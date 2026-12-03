@@ -1,9 +1,15 @@
-from itertools import permutations
 class Solution:
     def permute(self, nums: list[int]) -> list[list[int]]:
-        a=[]
-        for i in range(len(nums)+1):
-            for j in permutations(nums,i):
-                if len(j)==len(nums):
-                    a.append(j)
-        return a
+        path=[]
+        result=[]
+        def backtrack():
+            if len(path)==len(nums):
+                result.append(path.copy())
+                return 
+            for num in nums:
+                if num not in path:
+                    path.append(num)
+                    backtrack()
+                    path.pop()
+        backtrack()
+        return result
