@@ -4,7 +4,9 @@ class Solution:
         j=len(s)-1
         while i<=j:
             print(s[i],s[j])
-            if s[i]==s[j] or i==j:
+            if s[i]==s[j]:
+                return i
+            elif i==j:
                 return i
             else:
                 i+=1
