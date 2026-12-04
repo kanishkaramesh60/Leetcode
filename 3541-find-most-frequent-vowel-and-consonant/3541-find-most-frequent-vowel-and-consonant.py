@@ -7,8 +7,6 @@ class Solution:
                 vow[i]=vow.get(i,0)+1
             else:
                 con[i]=con.get(i,0)+1
-        print(vow)
-        print(con)
         vm=cm=0
         for key,value in vow.items():
             vm=max(vm,value)
