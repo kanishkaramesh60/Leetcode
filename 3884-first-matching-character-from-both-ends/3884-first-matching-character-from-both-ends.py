@@ -6,8 +6,6 @@ class Solution:
             print(s[i],s[j])
             if s[i]==s[j]:
                 return i
-            elif i==j:
-                return i
             else:
                 i+=1
                 j-=1
