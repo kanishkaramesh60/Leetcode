@@ -3,7 +3,6 @@ class Solution:
         i=0
         j=len(s)-1
         while i<=j:
-            print(s[i],s[j])
             if s[i]==s[j]:
                 return i
             else:
