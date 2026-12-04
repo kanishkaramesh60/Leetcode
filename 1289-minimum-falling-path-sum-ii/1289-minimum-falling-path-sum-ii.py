@@ -11,5 +11,4 @@ class Solution:
                         if k!=j:
                             b=min(dp[i-1][k],b)
                     dp[i][j]=grid[i][j]+b
-        print(dp)
         return min(dp[len(grid)-1])
