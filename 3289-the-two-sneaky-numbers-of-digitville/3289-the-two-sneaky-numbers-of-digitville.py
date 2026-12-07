@@ -1,7 +1,10 @@
 class Solution:
     def getSneakyNumbers(self, nums: List[int]) -> List[int]:
-        a=[]
+        d={}
         for i in nums:
-            if nums.count(i)==2:
-                a.append(i)
-        return list(set(a))
+            d[i]=d.get(i,0)+1
+        a=[]
+        for key,value in d.items():
+            if value==2:
+                a.append(key)
+        return a
