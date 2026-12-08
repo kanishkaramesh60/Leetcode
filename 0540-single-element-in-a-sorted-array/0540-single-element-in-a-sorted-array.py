@@ -1,8 +1,13 @@
 class Solution:
     def singleNonDuplicate(self, nums: List[int]) -> int:
-        d={}
-        for i in nums:
-            d[i]=d.get(i,0)+1
-        for key,value in d.items():
-            if value==1:
-                return key
+        low=0
+        high=len(nums)-1
+        while low<high:
+            m=(low+high)//2
+            if m%2==1:
+                m-=1
+            if nums[m]==nums[m+1]:
+                low=m+2
+            else:
+                high=m
+        return nums[high]
