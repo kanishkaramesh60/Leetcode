@@ -17,6 +17,4 @@ class Solution:
                     q.append(i)
                     vis[i]=True
                     b=node
-        print(a)
-        print(vis)
         return vis[destination]
