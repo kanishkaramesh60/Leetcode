@@ -7,7 +7,6 @@ class Solution:
                 if i==0:
                     return False
                 c+=1
-        print(c)
         if c>=1:
             return True
         else:
