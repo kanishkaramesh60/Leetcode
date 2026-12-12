@@ -3,5 +3,4 @@ class Solution:
         a=s[:k]
         a=a[::-1]
         a+=s[k:]
-        print(a)
         return a
