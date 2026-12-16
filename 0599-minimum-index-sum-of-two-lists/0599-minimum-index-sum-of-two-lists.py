@@ -5,7 +5,7 @@ class Solution:
             for j in range(len(list2)):
                 if list1[i]==list2[j]:
                     d.setdefault(i+j,[]).append(list1[i])
-        d=dict(sorted(d.items()))
-        for key,value in d.items():
-            return value
+        if not d:
+            return []
+        return d[min(d)]
         
