@@ -7,8 +7,6 @@ class Solution:
         for a,b in trust:
             outgoing[a]+=1
             incoming[b]+=1
-        print(incoming)
-        print(outgoing)
         for i in range(1,n+1):
             if incoming[i]==n-1 and outgoing[i]==0:
                 return i
