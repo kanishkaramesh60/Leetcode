@@ -3,8 +3,8 @@ class Solution:
         e=0
         o=0
         for i in range(len(num)):
-            if num[i].isalpha():
-                return False
+            #if num[i].isalpha():
+            #return False
             if i%2==0:
                 e+=int(num[i])
             else:
