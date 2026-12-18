@@ -9,4 +9,8 @@ class Solution:
                 e+=int(num[i])
             else:
                 o+=int(num[i])
-        return True if e==o else False
+        #return True if e==o else False
+        if e==o:
+            return True
+        else:
+            return False
