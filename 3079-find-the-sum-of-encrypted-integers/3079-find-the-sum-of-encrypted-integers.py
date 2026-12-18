@@ -10,6 +10,5 @@ class Solution:
                     b+=str(m)
                 else:
                     b+=s[j]
-            print(b) 
             c+=int(b)  
         return c
