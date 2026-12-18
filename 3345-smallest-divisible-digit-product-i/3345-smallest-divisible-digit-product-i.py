@@ -5,7 +5,6 @@ class Solution:
             s=str(n)
             for i in s:
                 c*=int(i)
-            print(n,c)
             if c%t==0:
                 return n
             c=1
