@@ -3,7 +3,7 @@ class Solution:
         c=0
         for i in nums:
             s=str(i)
-            m=max(list(map(int,s)))
+            m=max(s)
             b=""
             for j in range(len(s)):
                 if s[j]!=m:
