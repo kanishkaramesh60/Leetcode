@@ -1,10 +1,9 @@
 class Solution:
     def timeRequiredToBuy(self, tickets: list[int], k: int) -> int:
-        c=0
-        while tickets[k]>0:
-            for i in range(len(tickets)):
-                if tickets[i]>0:
-                    tickets[i]-=1
-                    c+=1
-                if tickets[k]==0:
-                    return c
+        t=0
+        for i in range(len(tickets)):
+            if i<=k:
+                t+=min(tickets[i],tickets[k])
+            else:
+                t+=min(tickets[i],tickets[k]-1)
+        return t
