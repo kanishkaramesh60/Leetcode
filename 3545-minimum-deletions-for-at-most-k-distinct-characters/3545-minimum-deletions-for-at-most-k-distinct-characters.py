@@ -7,13 +7,9 @@ class Solution:
             return 0
         c=0
         a=dict(sorted(d.items(),key=lambda x:x[1]))
-        print(a)
         n=len(d)
         for key,value in a.items():
             c+=value
             n-=1
-            print(n,c)
-            if n<=k:
-                #print(n,c)
+            if n==k:
                 return c
-        print(n,c)
