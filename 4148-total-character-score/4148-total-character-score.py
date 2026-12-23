@@ -9,20 +9,14 @@ class Solution:
         a=dict(sorted(a.items()))
         b=dict(sorted(b.items()))
         c=0
-        i=0
-        j=0
-        while i<len(a) and j<len(b):
-            k1=list(a.keys())[i]
-            k2=list(b.keys())[j]
-            if k1==k2:
-                v1=int(list(a.values())[i])
-                v2=int(list(b.values())[j])
-                c+=min(v1,v2)
-                i+=1
-                j+=1
-            else:
-                if ord(k1)>ord(k2):
-                    j+=1
-                else:
-                    i+=1
+        a1=[]
+        b1=[]
+        for k,v in a.items():
+            if k in b:
+                a1.append(v)
+        for k,v in b.items():
+            if k in a:
+                b1.append(v)
+        for i in range(len(a1)):
+            c+=min(a1[i],b1[i])
         return c
