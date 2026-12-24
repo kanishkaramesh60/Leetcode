@@ -1,17 +1,9 @@
 class Solution:
     def makeGood(self, s: str) -> str:
-        a=""
-        i=0
-        while i<len(s):
-            if len(a)==0:
-                a+=s[i]
+        c=[]
+        for i in range(len(s)):
+            if len(c)>0 and s[i]==c[-1].swapcase():
+                c.pop()
             else:
-                b=s[i].lower()
-                c=a[-1].lower()
-                if b==c and s[i]!=a[-1]:
-                    a=a[:-1]
-                else:
-                    a+=s[i]
-            i+=1
-        return a
-        
+                c.append(s[i])
+        return "".join(c)
